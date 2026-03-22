@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habesha Market — Authentic Ethiopian Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION BAR
+       Same on every page — copy this to all pages
+  ════════════════════════════════════════════ -->
+  <nav class="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">
+        🇪🇹 Habesha Market
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Cart Icon -->
+      <a href="cart.html" class="nav-cart">
+        🛒 Cart
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+       Big welcome banner at the top
+  ════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">✨ Authentic &amp; Premium Quality</p>
+      <h1 class="hero-title">
+        Discover the Finest<br>
+        <span class="hero-highlight">Ethiopian Products</span>
+      </h1>
+      <p class="hero-subtitle">
+        From hand-picked single-origin coffee to 
+        ancient spices and handcrafted treasures — 
+        straight from Ethiopia to your door.
+      </p>
+      <div class="hero-buttons">
+        <a href="products.html" class="btn btn-primary">
+          Shop Now →
+        </a>
+        <a href="about.html" class="btn btn-secondary">
+          Our Story
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Products</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Regions</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">10k+</span>
+          <span class="stat-label">Customers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-img-placeholder">
+        <span>☕</span>
+        <p>Ethiopian Coffee Ceremony</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CATEGORIES SECTION
+  ════════════════════════════════════════════ -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-sub">
+          Explore our curated collections
+        </p>
+      </div>
+      <div class="categories-grid">
+
+        <a href="products.html?category=coffee" class="category-card">
+          <div class="category-icon">☕</div>
+          <h3>Coffee</h3>
+          <p>Yirgacheffe, Sidama, Harrar</p>
+          <span class="category-count">24 products</span>
+        </a>
+
+        <a href="products.html?category=spices" class="category-card">
+          <div class="category-icon">🌶️</div>
+          <h3>Spices</h3>
+          <p>Berbere, Mitmita, Korarima</p>
+          <span class="category-count">18 products</span>
+        </a>
+
+        <a href="products.html?category=crafts" class="category-card">
+          <div class="category-icon">🏺</div>
+          <h3>Crafts</h3>
+          <p>Pottery, Baskets, Textiles</p>
+          <span class="category-count">32 products</span>
+        </a>
+
+        <a href="products.html?category=food" class="category-card">
+          <div class="category-icon">🍯</div>
+          <h3>Food</h3>
+          <p>Honey, Teff, Injera mix</p>
+          <span class="category-count">15 products</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FEATURED PRODUCTS
+       Shows 4 products on homepage
+       Real products loaded from products.js
+  ════════════════════════════════════════════ -->
+  <section class="featured-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Products</h2>
+        <a href="products.html" class="see-all">See All →</a>
+      </div>
+      <!-- Products injected here by app.js -->
+      <div class="products-grid" id="featuredProducts">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       WHY CHOOSE US
+  ════════════════════════════════════════════ -->
+  <section class="why-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Why Habesha Market?</h2>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card">
+          <div class="why-icon">🌱</div>
+          <h3>100% Authentic</h3>
+          <p>
+            Every product is sourced directly 
+            from Ethiopian farmers and artisans.
+            No middlemen. No compromises.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">✈️</div>
+          <h3>Fast Shipping</h3>
+          <p>
+            We ship worldwide from Addis Ababa.
+            Orders arrive in 5-10 business days
+            with full tracking.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">💎</div>
+          <h3>Premium Quality</h3>
+          <p>
+            Each item is hand-inspected before 
+            shipping. We guarantee quality or 
+            your money back.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🤝</div>
+          <h3>Community First</h3>
+          <p>
+            10% of every sale goes directly back 
+            to Ethiopian farming communities
+            and artisan cooperatives.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+       Same on every page
+  ════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-brand">
+        <h3>🇪🇹 Habesha Market</h3>
+        <p>
+          Bringing the authentic taste and 
+          beauty of Ethiopia to the world.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">Coffee</a></li>
+          <li><a href="#">Spices</a></li>
+          <li><a href="#">Crafts</a></li>
+          <li><a href="#">Food</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>📍 Addis Ababa, Ethiopia</p>
+        <p>📧 hello@habeshamarket.com</p>
+        <p>📞 +251 911 000 000</p>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Habesha Market. 
+         Made with ❤️ in Ethiopia.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts — always at bottom of body -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
